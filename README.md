@@ -40,6 +40,7 @@ npm install
 
 # 2. รัน Development Server
 npm run dev
+```
 
 ## Login Page:
 `<img width="1920" height="916" alt="image" src="https://github.com/user-attachments/assets/e9ca8936-ec73-44fd-9f09-1b41da83f889" />`
@@ -49,5 +50,6 @@ npm run dev
 
 ## Manage Budget:
 `<img width="1909" height="921" alt="image" src="https://github.com/user-attachments/assets/77411c93-8f4e-4c71-8086-162a18d881c6" />`
+
 
 
