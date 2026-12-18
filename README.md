@@ -45,7 +45,7 @@ npm run dev
 ## Login Page:
 <img width="1920" height="916" alt="image" src="https://github.com/user-attachments/assets/e9ca8936-ec73-44fd-9f09-1b41da83f889" />
 
-## Register Page
+## Register Page:
 <img width="1914" height="915" alt="image" src="https://github.com/user-attachments/assets/bc8bcc4a-4d1e-4b0a-bc0f-8e0d38fc38f4" />
 
 ## Manage Budget:
