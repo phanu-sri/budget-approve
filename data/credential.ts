@@ -65,9 +65,9 @@ export type User = {
 export const users: User[] = [
   {
     id: "u_01",
-    username: "phanu",
-    fullName: "ภาณุ ศรีบุญเพ็ง",
-    bankAccount: { bank: "กสิกรไทย", number: "1234567890", name: "ภาณุ ศรีบุญเพ็ง" },
+    username: "somsi",
+    fullName: "สมศรี ดีใจ",
+    bankAccount: { bank: "กสิกรไทย", number: "1234567890", name: "สมศรี ดีใจ" },
     password: "pass",
     role: "EMPLOYEE",
     lineOfWorkId: "LW01",
