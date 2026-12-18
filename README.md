@@ -35,6 +35,11 @@
 - **Styling & UI:** Tailwind CSS, TailGrids
 - **Data Storage:** Browser `localStorage`
 
+## ขอบเขตงานและข้อจำกัด
+- เป็น Frontend Prototype สำหรับรายวิชามหาวิทยาลัย จัดเก็บข้อมูลใน localStorage (ยังไม่ได้เชื่อมต่อ Backend / Database / API จริง)
+
+- ส่วนที่รับผิดชอบหลัก: หน้า Login / Register และหน้าตั้งค่างบประมาณ (Manage Budget) โดยใช้ TailGrids ช่วยขึ้นโครง UI และใช้เครื่องมือ AI ช่วยในการเขียนโค้ดบางส่วน
+
 ## วิธีรันโปรเจกต์บนเครื่อง (Local Development)
 
 ```bash
