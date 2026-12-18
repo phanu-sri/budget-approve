@@ -43,13 +43,13 @@ npm run dev
 ```
 
 ## Login Page:
-`<img width="1920" height="916" alt="image" src="https://github.com/user-attachments/assets/e9ca8936-ec73-44fd-9f09-1b41da83f889" />`
+<img width="1920" height="916" alt="image" src="https://github.com/user-attachments/assets/e9ca8936-ec73-44fd-9f09-1b41da83f889" />
 
-## Register Page:
-`<img width="1914" height="915" alt="image" src="https://github.com/user-attachments/assets/bc8bcc4a-4d1e-4b0a-bc0f-8e0d38fc38f4" />`
+## Register Page
+<img width="1914" height="915" alt="image" src="https://github.com/user-attachments/assets/bc8bcc4a-4d1e-4b0a-bc0f-8e0d38fc38f4" />
 
 ## Manage Budget:
-`<img width="1909" height="921" alt="image" src="https://github.com/user-attachments/assets/77411c93-8f4e-4c71-8086-162a18d881c6" />`
+<img width="1909" height="921" alt="image" src="https://github.com/user-attachments/assets/77411c93-8f4e-4c71-8086-162a18d881c6" />
 
 
 
